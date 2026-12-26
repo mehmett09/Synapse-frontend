@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Synapse | Kişisel bilgi alanı",
+    "description": "Synapse, notlarını, belgelerini ve kaynaklarını bir araya getirip aralarındaki bağlantıları keşfetmene yardımcı olmayı hedefleyen AI destekli kişisel bilgi alanıdır."
+  },
+  "language": {
+    "label": "Dil seçimi",
+    "tr": "Türkçe",
+    "en": "İngilizce"
+  },
+  "nav": {
+    "label": "Ana menü",
+    "open": "Menüyü aç",
+    "close": "Menüyü kapat",
+    "features": "Özellikler",
+    "how": "Nasıl çalışır?",
+    "vision": "Vizyon",
+    "explore": "Keşfet"
+  },
+  "hero": {
+    "label": "AI destekli kişisel bilgi alanı",
+    "title": "Bilgilerini bağla.\nFikirlerini büyüt.",
+    "description": "Notlarını, belgelerini ve kaynaklarını bir araya getir. Aralarındaki bağlantıları keşfet; biriktirdiğin bilgiyi yeni fikirlerin ve projelerin için kullan.",
+    "explore": "Synapse’i keşfet",
+    "status": "Geliştirme aşamasında"
+  },
+  "features": {
+    "title": "Bilgilerin birlikte daha anlamlı.",
+    "collect": {
+      "title": "Bilgini bir araya getir",
+      "description": "Notların, belgelerin ve araştırmaların tek bir bilgi alanında buluşsun."
+    },
+    "connect": {
+      "title": "Bağlantıları keşfet",
+      "description": "Farklı kaynaklardaki ortak fikirleri ve anlamlı ilişkileri görünür hâle getir."
+    },
+    "act": {
+      "title": "Bilgiden harekete geç",
+      "description": "Topladığın kaynakları proje adımlarına ve uygulanabilir görevlere dönüştür."
+    }
+  },
+  "how": {
+    "title": "Üç adımda, bilgiden yeni fikirlere.",
+    "collect": {
+      "title": "Topla",
+      "description": "Notlarını ve kaynaklarını bilgi alanına ekle."
+    },
+    "relate": {
+      "title": "İlişkilendir",
+      "description": "İlgili içerikleri birlikte incele, aralarındaki bağları keşfet."
+    },
+    "use": {
+      "title": "Kullan",
+      "description": "Bilgini araştırmalarına, projelerine ve sonraki adımlarına taşı."
+    }
+  },
+  "vision": {
+    "title": "Öğrenirken. Araştırırken. Üretirken.",
+    "description": "Synapse’in merkezindeki Knowledge Core, sakladığın bir notu ihtiyaç duyduğunda yeniden bulmanı, ilgili kaynaklarla birlikte incelemeni ve çalışmalarında kullanmanı kolaylaştırmayı hedefliyor."
+  },
+  "footer": {
+    "tagline": "Bilgiler arasında anlamlı bağlantılar."
+  }
+}

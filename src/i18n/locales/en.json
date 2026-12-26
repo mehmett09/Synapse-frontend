@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Synapse | Personal knowledge space",
+    "description": "Synapse is an AI-powered personal knowledge space designed to help you bring notes, documents and sources together and discover connections between them."
+  },
+  "language": { "label": "Choose a language", "tr": "Turkish", "en": "English" },
+  "nav": {
+    "label": "Main navigation",
+    "open": "Open menu",
+    "close": "Close menu",
+    "features": "Features",
+    "how": "How it works",
+    "vision": "Vision",
+    "explore": "Explore"
+  },
+  "hero": {
+    "label": "AI-powered personal knowledge space",
+    "title": "Connect your knowledge.\nGrow your ideas.",
+    "description": "Bring your notes, documents and sources together. Discover how they connect and use what you've gathered to develop new ideas and projects.",
+    "explore": "Explore Synapse",
+    "status": "In development"
+  },
+  "features": {
+    "title": "Knowledge makes more sense in context.",
+    "collect": {
+      "title": "Bring it all together",
+      "description": "Keep your notes, documents and research in one personal knowledge space."
+    },
+    "connect": {
+      "title": "Discover connections",
+      "description": "Spot shared ideas and meaningful connections across different sources."
+    },
+    "act": {
+      "title": "Put knowledge into action",
+      "description": "Turn the sources you've gathered into project steps and practical tasks."
+    }
+  },
+  "how": {
+    "title": "From knowledge to new ideas in three steps.",
+    "collect": {
+      "title": "Collect",
+      "description": "Add notes and sources to your knowledge space."
+    },
+    "relate": {
+      "title": "Connect",
+      "description": "Explore related material side by side and see how it fits together."
+    },
+    "use": {
+      "title": "Apply",
+      "description": "Use what you know in your research, your projects and whatever comes next."
+    }
+  },
+  "vision": {
+    "title": "As you learn. As you research. As you create.",
+    "description": "Knowledge Core, at the heart of Synapse, is designed to make it easier to find a saved note when you need it, review it alongside related sources and use it in your work."
+  },
+  "footer": { "tagline": "Meaningful connections across your knowledge." }
+}
+
